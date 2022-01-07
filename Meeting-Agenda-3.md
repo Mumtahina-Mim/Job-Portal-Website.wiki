@@ -5,7 +5,7 @@
 ## Attendees: 
  Rafnun Nusrat , Akram Khan , Mumtahina Mim, Mehedi hasan Noyon , Mohidul islam.
 
-Decisions
+##Decisions
 1. Decision about the git hub wiki will use in the project.
 2. Decision about the src will use .
 3. Divination team will show and explain their perticular coding standards and documentation tool. 
