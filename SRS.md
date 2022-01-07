@@ -134,6 +134,15 @@ To design and implement this project, these tools, IDE and software would be use
 \\3.Visual Code Studio
 \\4.Browser
 \subsection{User Documentation}
+ONLINE JOB PORTAL is a website designed for searching  jobs.  Admin can enter the jobs available. User have to register themselves  ,and then after login , these jobs are displayed to users on the basis of their search keywords.
+
+Admin module: 
+
+This module allows adding, deleting and modifying of new, jobs available .Admin can add city, stream, and more details about jobs. Admin also can  view the list of candidates those have applied for jobs , and can add news important for candidates. Admin can change his password.
+
+User Module: 
+
+Users should register themselves, they can login using their email and password. Then they can search job according to their interest . User can apply for jobs by clicking on the jobs displayed.
 \subsection{Assumptions and Dependencies}
 
 The assumptions and dependencies for this system are:
