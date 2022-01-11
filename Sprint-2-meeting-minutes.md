@@ -13,7 +13,7 @@ Akram  :  Admin Panel
 Mum :  
 Mehadi: Job Seeker
 
-Misty:
+Rafnun:I'll work on employer and application submission and getting applications
 
 Mohidul: 
 ######
