@@ -16,7 +16,7 @@ Mehadi: Job Seeker
 
 Rafnun:I'll work on employer and application submission and getting applications
 
-Mohidul: 
+Mohidul: Company Page Design
 ######
 ### ANOTHER  TASK FOR MOHIDUL: update Documentation Tools
 ######
