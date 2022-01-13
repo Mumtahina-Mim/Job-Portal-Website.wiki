@@ -1,4 +1,4 @@
-# Documentation Tool: LaRecipe
+# Documentation Tool: La Recipe
 ## Installation process:
 ☝️ Install️the️package️via️composer.
 composer️require️binarytorch/larecipe
