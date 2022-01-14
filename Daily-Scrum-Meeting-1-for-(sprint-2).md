@@ -36,6 +36,9 @@
   I also faced some problems when I tried to make connection between different file of my project like proper connection in route folder   
 
 ## Mohidul:
+    Feature Reviewed.
+    Start Coding.
+    Hasnot used documentation tool till meeting.
 
 ## Rafnun :
 
