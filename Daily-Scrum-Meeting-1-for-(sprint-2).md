@@ -17,7 +17,7 @@
 
    However , I am solving the problem fairly .
 
-   I have reduced the errors .
+   I have not reduced the errors .
 
    I was talking about these problems to the teammates in slack.
 
