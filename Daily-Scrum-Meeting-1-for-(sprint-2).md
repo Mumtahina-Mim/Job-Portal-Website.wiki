@@ -22,7 +22,7 @@
    I was talking about these problems to the teammates in slack.
 
 ## Mum:  
-      I can not marge her code in git but I push in git my part.
+      I can not marge my code in git but I push in git my part.
 
       I don’t understand which features can be kept.
 
