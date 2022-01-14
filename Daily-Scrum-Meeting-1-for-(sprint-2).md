@@ -1,4 +1,4 @@
-## Daily Scrum Meeting for (sprint 2)
+## Daily Scrum Meeting 1 for (sprint 2)
 ## Date: 11.01.202
 ## Time : 12.00pm
 ## Platform: zoom 
