@@ -17,7 +17,8 @@
       I can not marge her code in git but I push in git my part. I don’t understand which features can be kept. I’m having trouble understanding some of the code.I’m getting a lot of bugs. Which I will try to resolve tonight .
 
 ## Mehedi hasan: 
-  I have faced some problem when I tried to make connection between job seeker page to database
+  I have faced some problem when I tried to make connection between job seeker page to database.
+
 I also faced some problems when I tried to make connection between different file of my project like proper connection in route folder   
 
 ## Mohidul:
