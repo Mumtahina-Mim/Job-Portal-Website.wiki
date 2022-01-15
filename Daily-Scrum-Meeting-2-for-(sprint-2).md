@@ -15,6 +15,9 @@
 ### 3.Nayan:  
          I connect between job seeker page to database.
 ### 4.Mohidul :
+         Card added in Trello.
+         Coding is going on.
+         
 
 # Which problem we face 
 
@@ -25,6 +28,7 @@ Mehedi Nayan:
 
 
 ### Mohidul:
+       Trying to write document in code but failed to create documentation file.
 
 ### Mumtahina: 
    I couldn't push in any way after merging at Git. 
