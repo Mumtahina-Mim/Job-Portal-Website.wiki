@@ -7,7 +7,7 @@
                  Nazmul Alam Khan (Akram)
                  Mehedi Nayan 
                  Mohidul
-                 Misty
+                 Rafnun
 #   Previous Problem Solving :
 
 # 1.Mum: 
@@ -19,11 +19,11 @@
            I solved the connection problem . 
 # 4.Mohidul :
 
-# 5.Misty:
+# 5.Rafnun: Pushed to some of my code. Working on further coding. 
 
 # Which problem we face 
 
-# Rafnun Nusrat :
+# Rafnun Nusrat :Couldn't push through git bash or command prompt. So eventually drag and drop files from my device. 
 
 # Mehedi Nayan :
 I have some problem of testing in code .
