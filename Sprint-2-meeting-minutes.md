@@ -8,7 +8,7 @@
                  Mehadi Hasan 
                  Mohidul
 ### Work divide by team member (please everyone update your decision )
-Akram  :  Company and catagory
+Akram  :  Company and catagory And  employe dashboard
 
 Mum :  JOB Post
 
