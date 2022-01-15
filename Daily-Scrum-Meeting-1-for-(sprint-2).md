@@ -7,7 +7,7 @@
                  Nazmul Alam Khan (Akram)
                  Mehedi Nayan 
                  Mohidul
-                 Misty
+                 Rafnun
 ## Which problem we face 
 
 # Akram:  
@@ -41,4 +41,6 @@
     Hasnot used documentation tool till meeting.
 
 ## Rafnun :
+    Facing some problems to push code at git. Neither Git Bash nor command prompt is working. Also haven't finished my code fully. 
+
 
