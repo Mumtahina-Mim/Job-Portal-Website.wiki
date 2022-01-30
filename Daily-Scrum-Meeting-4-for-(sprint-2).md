@@ -7,7 +7,7 @@
                  Nazmul Alam Khan (Akram)
                  Mehedi Nayan 
                  Mohidul
-                 Misty
+                 Rafnun
 ## Previous Problem Solving:
 ### 1.Mum: 
 I have some problem in documentation tools. But I can solve my problem. And I was off work for a while because I was very ill. Which I mentioned in Slack. Now I am starting to do the testing work. Hopefully I can finish my part.
@@ -17,12 +17,12 @@ I also have some problem in documentation tools. But I can solve my problem.
 I complete my documentation part. I have some problem in documentation tools. But I can solve my problem.          
 ###  4.Mohidul :
 
-### 5.Misty:
+### 5.Rafnun:Completed all coding parts .Trying to do documentation. 
 
 ## Which problem we face 
 
 
-### Rafnun Nusrat :
+### Rafnun Nusrat :Facing lots of problems including device problem and installation problem .Hope to solve soon. 
 
 
 
