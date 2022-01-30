@@ -16,7 +16,7 @@ I also have some problem in documentation tools. But I can solve my problem.
 ### 3.Nayan:
 I complete my documentation part. I have some problem in documentation tools. But I can solve my problem.          
 ###  4.Mohidul :
-
+Coding section has reviewed.
 ### 5.Rafnun:Completed all coding parts .Trying to do documentation. 
 
 ## Which problem we face 
@@ -32,7 +32,7 @@ I complete my documentation part. I have some problem in documentation tools. Bu
 
 ### Mohidul:
 
-
+Documentation section has been not completed.
 
 ### Mumtahina: 
 
